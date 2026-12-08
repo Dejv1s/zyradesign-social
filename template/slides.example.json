@@ -1,0 +1,29 @@
+{
+ "linkedin_slide": 1,
+ "slides": [
+  {"illustration": "scale", "kicker": "ANALOGIE", "headline": ["Váš web váží", "víc než <em>Doom</em>"],
+   "sub": "Celá hra z roku 1993 měla kolem 2,4&nbsp;MB.", "top": 120, "bottom": 200, "align": "center", "seed": 41},
+  {"kicker": "KOLIK VÁŽÍ BĚŽNÝ WEB", "big": "2 MB+", "headline": ["jedna obyčejná", "<em>úvodní stránka</em>"], "hsize": "m",
+   "sub": "Tolik má v roce 2025 medián domovské stránky na mobilu. Logo, pár odstavců, formulář.",
+   "source": "HTTP Archive, Web Almanac 2025 (Page Weight)"},
+  {"kicker": "ZA DESET LET", "headline": ["Skoro <em>3×</em> těžší"], "hsize": "l",
+   "sub": "Medián mobilní domovské stránky, vždy v&nbsp;červenci.",
+   "bars": [{"label": "2015", "v": 845, "val": "845 KB"}, {"label": "2025", "v": 2362, "val": "2 362 KB", "hot": true}],
+   "source": "HTTP Archive, Web Almanac 2025 (Page Weight)"},
+  {"kicker": "KAM TA VÁHA MIZÍ", "headline": ["Dva největší", "<em>žrouti dat</em>"],
+   "items": [{"icon": "image", "text": "Obrázky: zhruba třetina", "small": "medián 911 KB na mobilu"},
+             {"icon": "code", "text": "JavaScript: zhruba čtvrtina", "small": "medián 632 KB na mobilu"},
+             {"icon": "chart", "text": "Zbytek: písma, styly, HTML", "small": "obvykle ta menší část"}],
+   "source": "HTTP Archive, Web Almanac 2025 (Page Weight)"},
+  {"kicker": "TEST NA MINUTU", "headline": ["Zvažte si", "<em>svůj web</em>"],
+   "items": [{"icon": "num", "text": "Otevřete web v Chrome, zmáčkněte F12"},
+             {"icon": "num", "text": "Záložka Network, zaškrtněte <em>Disable&nbsp;cache</em>"},
+             {"icon": "num", "text": "Obnovte stránku (F5)"},
+             {"icon": "num", "text": "Dole čtěte číslo u <em>transferred</em>"}]},
+  {"illustration": null, "kicker": "CO S TÍM", "headline": ["Tři kroky,", "<em>které zaberou</em>"], "hsize": "m",
+   "items": [{"icon": "image", "text": "Obrázky ve WebP nebo AVIF", "small": "a v rozměru, v jakém se opravdu zobrazí"},
+             {"icon": "lazy", "text": "loading=\"lazy\" pod ohybem", "small": "co není vidět, se načte až při scrollu"},
+             {"icon": "trash", "text": "Pryč se skripty, které nic nedělají", "small": "staré pixely, slidery, nepoužité knihovny"}],
+   "cta": "Kolik vám vyšlo? Napište číslo do komentářů.", "seed": 52}
+ ]
+}
